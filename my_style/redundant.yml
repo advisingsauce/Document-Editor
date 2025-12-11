@@ -1,0 +1,54 @@
+---
+extends: substitution
+message: "Try '%s'"
+description: "These phrases repeat themselves, adding words"
+level: warning
+scope: paragraph
+ignorecase: true
+
+swap:
+  - end result: result
+  - past history: history
+  - final outcome: outcome
+  - prior experience: experience
+  - future plans: plans
+  - advance notice: notice
+  - absolutely necessary: necessary
+  - basic fundamentals: basics
+  - each and every: all
+  - free gift: gift
+  - first and foremost: first
+  - refer back: refer
+  - return back: return
+  - true facts: facts
+  - unexpected surprise: surprise
+  - usual custom: custom
+  - written down: written
+  - period of time: time
+  - personal opinion: opinion
+  - mutual cooperation: teamwork
+  - red in color: red
+  - small in size: small
+  - tall in height: tall
+  - round in shape: round
+  - close proximity: close
+  - still remains: remains
+  - end result: result
+  - new innovation: new
+  - final outcome: outcome
+  - revert back: revert
+  - ATM machine: ATM
+  - PIN number: PIN
+  - advance planning: planning
+  - actual fact: fact
+  - added bonus: bonus
+  - brief summary: summary
+  - exact same: same
+  - final completion: completion
+  - general public: public
+  - important essentials: essentials
+  - major breakthrough: breakthrough
+  - merge together: merge
+  - over exaggerate: exaggerate
+  - repeat again: repeat
+  - unexpected emergency: emergency

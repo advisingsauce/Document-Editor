@@ -1,0 +1,27 @@
+---
+extends: conditional
+message: "Do you need an &?"
+description: "&s should only be used in a title/company name, not as a substitution for 'and'"
+level: warning
+scope: paragraph
+
+first: '&' #If I see an ampersand...
+second: '\b' #I better instead just see a word boundary
+
+exceptions: #Unless the ampersand is in this context:
+ - AT&T
+ - Procter & Gamble
+ - Johnson & Johnson
+ - Barnes & Noble
+ - Ben & Jerry's
+ - H&M (Hennes & Mauritz)
+ - Ernst & Young
+ - Dolce & Gabbana
+ - Marks & Spencer
+ - M&M's (Mars & Murrie's)
+ - Bed Bath & Beyond
+ - A&W (Root Beer)
+ - Abercrombie & Fitch
+ - Tiffany & Co.
+ - AT&T
+ - S&P Global

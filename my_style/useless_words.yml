@@ -1,0 +1,88 @@
+---
+extends: existence
+message: "Maybe get rid of '%s'"
+description: "Words like these don't add anything"
+level: warning
+scope: paragraph
+ignorecase: true
+nonword: true
+tokens:
+  - applicable
+  - asked
+  - at this point
+  - available
+  - basically
+  - completely
+  - conducted
+  - definitely
+  - essentially
+  - in essence
+  - generally
+  - virtually
+  - totally
+  - particular
+  - ponder
+  - practically
+  - quite
+  - replied
+  - somewhat
+  - successfully
+  - individual
+  - particular
+  - really
+  - more or less
+  - kind of
+  - type of
+  - sort of
+  - actually
+  - basically speaking
+  - due to the fact that
+  - at the end of the day
+  - literally
+  - for all intents and purposes
+  - very
+  - truly
+  - just
+  - really quite
+  - needless to say
+  - as a matter of fact
+  - in my opinion
+  - in my humble opinion
+  - it should be noted that
+  - the fact of the matter is
+  - in order to
+  - as far as I’m concerned
+  - in the process of
+  - with all due respect
+  - to be honest
+  - by means of
+  - for the purpose of
+  - in light of the fact that
+  - to a certain extent
+  - as of yet
+  - as per your request
+  - it is important to note
+  - at the present time
+  - for what it’s worth
+  - all things considered
+  - having said that
+  - allow me to
+  - to tell you the truth
+  - in any way, shape, or form
+  - as such
+  - be that as it may
+  - for the most part
+  - to put it simply
+  - to make a long story short
+  - in a sense
+  - due to unforeseen circumstances
+  - if you will
+  - not unlike
+  - needless to mention
+  - in the final analysis
+  - to a large degree
+  - what I mean to say is
+  - arguably
+  - in conclusion
+  - in retrospect
+  - with that being said

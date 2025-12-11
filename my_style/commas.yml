@@ -1,0 +1,10 @@
+---
+extends: occurrence
+message: "Try to use less commas in this sentence"
+description: "3 commas is already plenty for a sentence"
+level: suggestion
+scope: sentence
+ignorecase: true
+
+max: 3 #maximum amount of something
+token: ',' #that something being a comma

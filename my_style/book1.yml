@@ -1,0 +1,126 @@
+---
+extends: substitution
+message: "Try '%s'"
+description: "These words are found in 'Pathways to the Common Core', a book with extremely bad writing"
+level: suggestion
+scope: paragraph
+ignorecase: true
+nonword: true
+
+swap:
+  - a series of: some
+  - ability: skill
+  - abilities: skills
+  - accessible: open
+  - achievement: success
+  - acknowledge: admit
+  - activit: task
+  - application: use
+  - approach: way
+  - appropriate: proper
+  - are empowered with: have
+  - articulate: clear
+  - aspect: part
+  - benefit: strengthen
+  - build the capacity to: learn to
+  - career-level: harder
+  - categor: type
+  - challenging: hard
+  - coalition: group
+  - coherent: clear
+  - component: part
+  - comprehension: understanding
+  - concept: idea
+  - contextualize: set
+  - converse: speak
+  - cornerstone: essential
+  - cultivate: raise
+  - daunting: hard
+  - demand: need
+  - demystify: unmask
+  - departure: withdrawal
+  - development: growth
+  - differentiate: alter
+  - diverse: different
+  - educator: teacher
+  - effectively: well
+  - elevate student performance: help students
+  - embark: go
+  - embrace: accept
+  - employ: use
+  - emphas: stress
+  - encompass: cover
+  - endeavor: work
+  - enhance: strengthen
+  - ensur: make sure
+  - environment: setting
+  - essential: crucial
+  - excellence: greatness
+  - experiment with: try
+  - facilitat: lead
+  - foster: raise
+  - foundation: base
+  - framework: structure
+  - gather: get
+  - higher-order: better
+  - highlight: stress
+  - implement: carry out
+  - include: have
+  - incorporate: use
+  - increasingly: more
+  - instruction: teaching
+  - integrat: blend
+  - interconnect: link
+  - investigat: study
+  - isolated: kept
+  - limitation: constraint
+  - literature: books
+  - maintain: keep
+  - methodology: method
+  - monitor: watch
+  - navigat: explore
+  - necessary: needed
+  - opportunit: chance
+  - organization: structure
+  - paradigm: model
+  - participat: engage
+  - pathway: path
+  - permeat: spread
+  - perseverance: endurance
+  - persuasive: compelling
+  - pertinent: related
+  - pivotal: crucial
+  - practical: good
+  - practice: habit
+  - pragmatic: logical
+  - prepared: ready
+  - primary: main
+  - proficient: skillful
+  - recapitulat: review
+  - receiv: get
+  - recogniz: know
+  - redefin: change
+  - reinforc: strengthen
+  - requir: take
+  - resilience: flexibility
+  - revis: fix
+  - robust: strong
+  - scaffold: help
+  - scrutiniz: looking at
+  - select: choose
+  - shift toward: turn to
+  - signifigant: important
+  - sophisticated: refined
+  - spontaneuous: improvised
+  - strateg: method
+  - substantiat: ground
+  - systematically: methodically
+  - take ownership of: own
+  - take the form of: be
+  - thriv: grow
+  - traditional: common
+  - transform: turn
+  - transition: shift
+  - uncover: find
+  - underscor: stress
+  - various: different

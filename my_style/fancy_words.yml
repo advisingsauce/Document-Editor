@@ -1,0 +1,159 @@
+---
+extends: substitution
+message: "Try '%s'"
+description: "Fancy words can often lose the reader; use simple language instead"
+level: warning
+scope: paragraph
+ignorecase: true
+
+swap:
+ - Utilize: Use
+ - Facilitate: Help or make easier
+ - Utilization: Use
+ - Incorporate: Include
+ - Consequently: So
+ - Implement: Put into action
+ - Approximately: About
+ - Terminate: End
+ - Concurrently: At the same time
+ - Subsequently: Later on
+ - Pertaining to: About
+ - Invariably: Always
+ - Exemplify: Show
+ - Conversely: On the other hand
+ - Nonetheless: Nevertheless
+ - Enhance: Improve
+ - Facility: Building or place
+ - Cognizant: Aware
+ - Eradicate: Get rid of
+ - Circumvent: Avoid
+ - Notwithstanding: Despite
+ - Obfuscate: Confuse
+ - Precipitate: Cause
+ - Ameliorate: Improve
+ - Commence: Begin
+ - Assist: Help
+ - Mitigate: Reduce
+ - Obtain: Get
+ - Subsequent to: After
+ - Facilitation: Help or support
+ - Utilitarian: Practical
+ - Consequence: Result
+ - Inception: Beginning
+ - Cease: Stop
+ - Simultaneously: At the same time
+ - Therefore: So
+ - Regarding: About
+ - Constantly: Always
+ - Illustrate: Show
+ - Opposite: On the other hand
+ - Nevertheless: However
+ - Improve: Make better
+ - Location: Place
+ - Aware: Knowing
+ - Eliminate: Remove
+ - Bypass: Go around
+ - Although: Even though
+ - Confuse: Puzzle
+ - Lead to: Result in
+ - Initiate: Start
+ - Accomplish: Do
+ - Advantageous: Beneficial
+ - Allocate: Assign
+ - Appreciate: Value
+ - Assemble: Gather
+ - Benefit: Help
+ - Capable: Able
+ - Ceaselessly: Constantly
+ - Commence: Start
+ - Concept: Idea
+ - Consolidate: Combine
+ - Contribute: Add
+ - Demonstrate: Show
+ - Desire: Want
+ - Determine: Decide
+ - Devote: Give
+ - Emphasize: Stress
+ - Encourage: Urge
+ - Endorse: Approve
+ - Ensure: Make sure
+ - Enumerate: List
+ - Establish: Set up
+ - Evaluate: Judge
+ - Examine: Check
+ - Expand: Increase
+ - Facilitate: Help
+ - Generate: Make
+ - Hypothesis: Guess
+ - Identify: Find
+ - Illustrate: Show
+ - Impact: Affect
+ - Impose: Force
+ - Incorporate: Include
+ - Indicate: Show
+ - Influence: Affect
+ - Initiate: Start
+ - Innovative: New
+ - Integrate: Combine
+ - Intensify: Strengthen
+ - Introduce: Present
+ - Involve: Include
+ - Investigate: Look into
+ - Justify: Explain
+ - Lack: Miss
+ - Limit: Restrict
+ - Maintain: Keep
+ - Mention: Say
+ - Motivate: Inspire
+ - Navigate: Guide
+ - Negotiate: Bargain
+ - Observe: See
+ - Optimize: Improve
+ - Overcome: Beat
+ - Participate: Join
+ - Permit: Allow
+ - Scheme: Plan
+ - Postulate: Suggest
+ - Preserve: Save
+ - Prohibit: Ban
+ - Promote: Support
+ - Prove: Show
+ - Provide: Give
+ - React: Respond
+ - Reassure: Comfort
+ - Reiterate: Repeat
+ - Relax: Rest
+ - Relinquish: Give up
+ - Resolve: Solve
+ - Restrict: Limit
+ - Satisfy: Fulfill
+ - Signify: Mean
+ - Simplify: Make easier
+ - Substitute: Replace
+ - Suggest: Recommend
+ - Support: Help
+ - Surpass: Exceed
+ - Tackle: Handle
+ - Terminate: End
+ - Transition: Change
+ - Transmit: Send
+ - Undermine: Weaken
+ - Unify: Unite
+ - Update: Refresh
+ - Utilize: Use
+ - Verify: Check
+ - Vast: Huge
+ - Verify: Confirm
+ - Vitalize: Energize
+ - Withdraw: Take back
+ - Wrap up: Finish
+ - Yield: Give
+ - Acknowledge: Admit
+ - Adjust: Alter
+ - Allocate: Distribute
+ - Conclude: End
+ - Diminish: Lessen
+ - Enhance: Improve
+ - Evident: Clear
+ - Inquire: Ask
+ - Prioritize: Rank

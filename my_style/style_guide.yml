@@ -1,0 +1,39 @@
+---
+extends: substitution
+message: "Try '%s', '%s' is likely flawed (SEE NOTES)"
+description: "These are notes in the Economist's 'Style Guide'"
+level: suggestion
+scope: paragraph
+ignorecase: true
+nonword: true
+
+swap:
+  - affordable: 
+  - aggravate: worsen
+  
+  ################
+  # AMERICANISMS #
+  ################
+  
+  - additionally: and
+  - military: army
+  - automobile: car
+  - corporation: company
+  - courtroom: court
+  - courthouse: court 
+  - normalcy: normality
+  - obligate: oblige
+  - skyrocket: rocket
+
+  #Don't verb nouns
+  - author books: 
+  - gun down: shoot
+  - impact: affect
+  - pressure: press
+  
+  ##################
+
+  - presently: soon
+  - anon: soon
+  - as of: after
+

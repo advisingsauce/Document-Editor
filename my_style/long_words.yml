@@ -1,0 +1,59 @@
+---
+extends: substitution
+message: "Try '%s'"
+description: "Why use long words when you can use short words?"
+level: suggestion
+scope: paragraph
+ignorecase: true
+
+swap:
+ - Accomplish\b: Do
+ - Acquire\b: Get
+ - Additional\b: More
+ - Advantageous\b: Helpful
+ - Affirmation\b: Yep
+ - Alteration\b: Change
+ - Ascertain\b: Find out
+ - Assistance\b: Help
+ - Attempt\b: Try
+ - Authorize\b: Allow
+ - Beneficial\b: Good
+ - Commence\b: Start
+ - Compensate\b: Pay
+ - Conduct\b: Lead
+ - Consequently\b: So
+ - Considerable\b: Big
+ - Contemplate\b: Think
+ - Demonstrate\b: Show
+ - Determine\b: Decide
+ - Differentiate\b: Tell apart
+ - Discontinue\b: Stop
+ - Disseminate\b: Spread
+ - Eliminate\b: Cut
+ - Emphasize\b: Stress
+ - Employ\b: Use
+ - Encounter\b: Meet
+ - Endeavor\b: Try
+ - Eradicate\b: Kill
+ - Establish\b: Set up
+ - Evaluate\b: Judge
+ - Expedite\b: Hurry
+ - Facilitate\b: Ease
+ - Fluctuate\b: Vary
+ - Formulate\b: Plan
+ - Frequently\b: Often
+ - Identify\b: Find
+ - Illustrate\b: Show
+ - Implement\b: Do
+ - Imply\b: Suggest
+ - Incentivize\b: Motivate
+ - Initiate\b: Start
+ - Innovate\b: Renew
+ - Inquire\b: Ask
+ - Integrate\b: Mix
+ - Interpret\b: Read
+ - Investigate\b: Check
+ - Modify\b: Change
+ - Objective\b: Goal
+ - Obtain\b: Get
+ - Participate\b: Join

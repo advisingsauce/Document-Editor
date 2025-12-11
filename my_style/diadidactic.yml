@@ -1,0 +1,116 @@
+---
+extends: existence
+message: "Avoid textbok words like '%s'"
+description: "Diadidactic words like this make your text sound like it's a schoolbook. If it is, however, great!"
+level: suggestion
+scope: paragraph
+ignorecase: true
+nonword: true
+
+tokens:
+ - Compare
+ - Consider 
+ - Expect 
+ - Imagine 
+ - Look at
+ - Note
+ - Prepare for 
+ - Remember or
+ - Pedagogy
+ - Didactic
+ - Instruction
+ - Exposition
+ - Enlightenment
+ - Erudition
+ - Curriculum
+ - Educate
+ - Tutelage
+ - Didacticism
+ - Knowledge
+ - Mentorship
+ - Training
+ - Lesson
+ - Seminar
+ - Lecture
+ - Tutorial
+ - Workshop
+ - Schooling
+ - Textbook
+ - Concept
+ - Theory
+ - Academia
+ - Instructional
+ - Didacticist
+ - Study
+ - Discipline
+ - Class
+ - Pedagogical
+ - Cognition
+ - Understanding
+ - Wisdom
+ - Comprehension
+ - Inquiry
+ - Thesis
+ - Dissertation
+ - Examination
+ - Evaluation
+ - Assessment
+ - Critique
+ - Interpretation
+ - Elucidation
+ - Explanation
+ - Clarification
+ - Conceptualization
+ - Practicality
+ - Proficiency
+ - Aptitude
+ - Insight
+ - Feedback
+ - Mentoring
+ - Cognizance
+ - Reflection
+ - Articulation
+ - Explanation
+ - Interpretation
+ - Theory
+ - Precept
+ - Didacticism
+ - Rhetoric
+ - Argumentation
+ - Discourse
+ - Pedagogic
+ - Teaching method
+ - Paradigm
+ - Pedagogue
+ - Literacy
+ - Curriculum design
+ - Scholarly
+ - Cognitive
+ - Syntax
+ - Semantics
+ - Cognitive development
+ - Problem-solving
+ - Memorization
+ - Analysis
+ - Praxis
+ - Synthesis
+ - Inquiry-based
+ - Scaffolding
+ - Constructivism
+ - Interaction
+ - Collaboration
+ - Engagement
+ - Practicum
+ - Content
+ - Pedagogic strategy
+ - Subject matter
+ - Lecture-based
+ - Active learning
+ - Bloom's taxonomy
+ - Knowledge transfer
+ - Conceptual framework
+ - Content delivery
+ - Knowledge acquisition
+ - Active recall
+ - Guided learning
+ - E-learning

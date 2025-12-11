@@ -1,0 +1,111 @@
+---
+extends: substitution
+message: "Try '%s'"
+description: "Why not just use a simple verb?"
+level: warning
+scope: paragraph
+ignorecase: true
+
+swap:
+  - Render inoperative: cripple
+  - Militate against: battle
+  - Make contact with: contact
+  - Be subjected to: under
+  - Give rise to: start
+  - Give grounds for: support
+  - Have the effect of: do
+  - Play a leading part in: lead
+  - Play a leading role in: lead
+  - Make itself felt: feel
+  - Take effect: effect
+  - Exhibit a tendency to: often
+  - Serve the purpose of: does
+  - At this point in time: now
+  - In the event that: if
+  - In close proximity to: near
+  - In the process of: doing
+  - Due to the fact that: because
+  - For the purpose of: to
+  - At the present moment in time: now
+  - With the exception of: except
+  - As a result of: because of
+  - In the course of: during
+  - In the vicinity of: near
+  - In terms of: about
+  - For the reason that: because
+  - By means of: by
+  - At the same time as: while
+  - In the near future: soon
+  - In relation to: about
+  - Owing to the fact that: because
+  - In the case of: for
+  - In regard to: about
+  - On the grounds that: because
+  - In light of the fact that: because
+  - With respect to: about
+  - In accordance with: following
+  - With reference to: about
+  - On the basis of: by
+  - In connection with: with
+  - For the duration of: during
+  - In the event of: if
+  - With the aim of: to
+  - In order to: to
+  - In conjunction with: with
+  - With regard to: about
+  - In anticipation of: expecting
+  - For the reason of: because
+  - In an effort to: trying to
+  - As a consequence of: because of
+  - In the direction of: toward
+  - In terms of reference: regarding
+  - In possession of: has
+  - With the intention of: intending to
+  - In the interest of: for
+  - For the benefit of: for
+  - In the middle of: amid
+  - At the conclusion of: after
+  - In the event of the occurrence of: if
+  - With regard to the fact that: since
+  - At a later date: later
+  - In advance of: before
+  - As part of: in
+  - In the vicinity of the location: near
+  - By virtue of the fact that: because
+  - As a result of the fact that: because
+  - In the absence of: without
+  - In possession of the ability to: can
+  - In the state of being: being
+  - For the purpose of achieving: to achieve
+  - On account of the fact that: because
+  - In the event of the fact that: if
+  - For the reason for the fact that: because
+  - As a matter of fact: actually
+  - With the aim of achieving: to
+  - In close proximity to the location: near
+  - For the sake of: for
+  - In the event of a need to: if
+  - In light of the circumstances: considering
+  - In relation to the fact that: since
+  - With respect to the issue of: about
+  - At the conclusion of the event: after
+  - With respect to the fact that: because
+  - In the event of the absence of: if there is no
+  - In the process of being: being
+  - In the face of: despite
+  - In view of the fact that: since
+  - For the purpose of carrying out: to carry out
+  - As a function of: as
+  - In advance of the situation: before
+  - With a view to: aiming to
+  - In the context of: about
+  - For the purpose of determining: to determine
+  - At the current time: now
+  - On the occasion of: when
+  - As a part of the process of: during
+  - In a state of being: being
+  - For the purpose of obtaining: to obtain
+  - In a condition of being: being
+  - In accordance with the terms of: by
+  - In a situation where: when
+  - In the process of becoming: becoming

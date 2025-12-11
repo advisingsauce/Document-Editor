@@ -1,0 +1,51 @@
+---
+extends: conditional
+message: "What does '%s' stand for?"
+description: "Some acronyms are really well known, like USA and FBI, but others need elaboration"
+level: suggestion
+scope: paragraph
+
+first: '\b([A-Z]{3, 5})\b'
+#If there is a word boundary, 3-5 capital letters then another word boundary (ACRONYM)...
+second: '(?:\b[A-Z][a-z]+ )+\(([A-Z]{3,5})\)'
+# Then there better be a capitalized description with however many characters, THEN the described acronym
+
+exceptions: #EXCEPT really well known ones like:
+ - NASA
+ - NATO
+ - FBI
+ - CIA
+ - AIDS
+ - ASAP
+ - ATM
+ - DNA
+ - GPS
+ - CEO
+ - UNESCO
+ - HIV
+ - SWAT
+ - FAQ
+ - SCUBA
+ - FDR
+ - NBC
+ - SPF
+ - AWOL
+ - YOLO
+ - AT&T
+ - IQ
+ - YMCA
+ - IRS
+ - UPS
+ - SIM
+ - I
+ - II
+ - III
+ - IV
+ - V
+ - VI
+ - VII
+ - VIII
+ - IX
+ - X
+ 
+ 

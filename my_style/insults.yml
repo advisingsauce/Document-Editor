@@ -1,0 +1,59 @@
+---
+extends: existence
+message: "Don't use '%s'"
+description: "Insults are not only cruel and rude, but when directed to the reader drives them away."
+level: warning
+scope: paragraph
+ignorecase: true
+nonword: true
+
+tokens:
+ - Arrogant
+ - Obnoxious
+ - Ignorant
+ - Rude
+ - Inconsiderate
+ - Idiotic
+ - Lazy
+ - Vulgar
+ - Nasty
+ - Cruel
+ - Hypocritical
+ - Annoying
+ - Stupid
+ - Disrespectful
+ - Dishonest
+ - Conceited
+ - Insolent
+ - Pathetic
+ - Ugly
+ - Selfish
+ - Unpleasant
+ - Brash
+ - Greedy
+ - Narcissistic
+ - Disgusting
+ - Cowardly
+ - Malicious
+ - Ignoble
+ - Clueless
+ - Worthless
+ - Despicable
+ - Repulsive
+ - Inept
+ - Hateful
+ - Repugnant
+ - Abominable
+ - Dreadful
+ - Abhorrent
+ - Vicious
+ - Miserable
+ - Contemptible
+ - Loathsome
+ - Detestable
+ - Horrible
+ - Ruthless
+ - Malevolent
+ - Disgraceful
+ - Insufferable
+ - Repellant

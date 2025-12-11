@@ -1,0 +1,13 @@
+---
+extends: existence
+message: "'%s' could be passive"
+description: "Passive language can lose the attention of the reader"
+level: suggestion
+scope: paragraph
+ignorecase: true
+nonword: true
+raw:
+  \b(am|are|were|being|is|been|was|be)\b\s* #Word boundary (space/hyphen/etc.) followed by one of these followed by a word boundary, a space, then the following tokens (*)
+
+tokens:
+  - '[^\s+]*["e"][n|d](\b)' #Any word that ends with -ed or -en
